@@ -4,10 +4,10 @@
   "maintenance": false,
   "maintenance_message": "Server is down for maintenance. Check Discord Announcements for updates",
   "server": {
-    "primary_host": "85.155.121.116",
-    "port": 19008,
+    "primary_host": "150.251.116.23",
+    "port": 19019,
     "nameServer": "QFS3 Status",
-    "hosts": ["85.155.121.116", "qfs3.qsmpfansrv.com"]
+    "hosts": ["150.251.116.23", "qfs3.qsmpfansrv.com"]
   },
   "modpack_url": "https://link-to-your-modpack.zip"
 }
